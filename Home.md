@@ -1,6 +1,10 @@
 Ahoj!
 Tady budeme shromažďovat informace k Tvému tréninku, abys měl vše pohromadě a mohl se k tomu v budoucnu vracet.
 
+# Úkoly:
+* Úkol č. 1 - **do 21.10.2017, 23:00**: [https://github.com/pan-kumrd/MGITP/wiki/Úkol-1-(do-21.10.2017,-23:00)](https://github.com/pan-kumrd/MGITP/wiki/Úkol-1-(do-21.10.2017,-23:00))
+
+# O Microbitu:
 V první části tréninku budeme na výuku používat Microbit. Pár úvodních slov o něm:
 
 ## Co je to BBC micro:bit?
