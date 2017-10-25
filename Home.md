@@ -3,6 +3,7 @@ Tady budeme shromažďovat informace k Tvému tréninku, abys měl vše pohromad
 
 # Úkoly:
 * Úkol č. 1 - **do 21.10.2017, 23:00**: [https://github.com/pan-kumrd/MGITP/wiki/Úkol-1-(do-21.10.2017,-23:00)](https://github.com/pan-kumrd/MGITP/wiki/Úkol-1-(do-21.10.2017,-23:00))
+* Úkol č. 2 - **do 28.10.2017, 23:00**: [https://github.com/pan-kumrd/MGITP/wiki/%C3%9Akol-2-(do-28.10.2017,-23:00)](https://github.com/pan-kumrd/MGITP/wiki/%C3%9Akol-2-(do-28.10.2017,-23:00))
 
 # O Microbitu:
 V první části tréninku budeme na výuku používat Microbit. Pár úvodních slov o něm:
