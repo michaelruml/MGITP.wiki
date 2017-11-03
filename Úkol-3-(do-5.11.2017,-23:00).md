@@ -21,7 +21,7 @@ S trochou štěstí bys teď měl mít funkční prostředí. Jak to vyzkoušet:
 2) Ve VS Code jdi to File->Open Folder a otevři tu složku
 3) File->New File
 4) Soubor hned ulož, např jako test.py (přípona je důležitá). Ulož jej do vytvořené složky
-5) Otevře se ti prázdný editor, napiš nějaký jednoduchá příkaz. Třeba `print(HUEHUEHUEHUEHEUHUEHUEHUEHUE)`
+5) Otevře se ti prázdný editor, napiš nějaký jednoduchá příkaz. Třeba `print("HUEHUEHUEHUEHEUHUEHUEHUEHUE")`
 6) Přepni se do Explorer tabu `Ctrl+Shift+E`
 7) V pravém sloupci klikni na tvůj soubor `test.py` pravým a dej `Run Python file in Terminal`
 8) dole by se ti měl otevří terminál a provést příkaz, který jsi v bodě 5 napsal
